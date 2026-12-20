@@ -6,6 +6,16 @@ All notable changes to this project are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-20
+
+### Changed
+
+- The plugin now works in the Claude app and on claude.ai. The CLI wrapper moved from
+  `bin/swiggy-food` to `scripts/swiggy-food`, because claude.ai refuses plugins with files
+  in `bin/`. The skill runs it by path, so `swiggy-food` is no longer on the Bash `PATH`.
+- `plugin.json` declares the hosts the plugin reaches: `www.swiggy.com`,
+  `media-assets.swiggy.com`, `nominatim.openstreetmap.org` and `ip-api.com`.
+
 ## [0.1.0] - 2026-10-09
 
 ### Added
