@@ -1,6 +1,6 @@
 [project]
 name = "swiggy-food"
-version = "0.2.0"
+version = "0.2.1"
 description = "Live Swiggy restaurant and menu queries for the food-research skill"
 readme = "README.md"
 license = "MIT"
@@ -8,7 +8,7 @@ license-files = ["LICENSE"]
 authors = [
     { name = "Tanmay Shrivastava" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.9"
 dependencies = []
 
 [project.scripts]

@@ -8,7 +8,8 @@ The repository is a Claude Code plugin and its own marketplace.
 /plugin install what-to-order@what-to-order
 ```
 
-The skill runs `swiggy-food` by path from `scripts/` and needs [`uv`](https://docs.astral.sh/uv/).
+The skill runs `swiggy-food` by path from `scripts/`. It needs Python 3.9 or newer, and
+falls back to [`uv`](https://docs.astral.sh/uv/) only when `python3` is missing or older.
 The plugin ships nothing in `bin/`, because claude.ai refuses plugins that do.
 To try local changes without installing, run `claude --plugin-dir .`.
 
