@@ -40,7 +40,8 @@ swiggy-food cache                                    # size, age, location
 `swiggy-food` above is short for the script `"${CLAUDE_PLUGIN_ROOT}/scripts/swiggy-food"`.
 Nothing puts it on the `PATH`, so run it by that full path every time. If
 `${CLAUDE_PLUGIN_ROOT}` is empty, the plugin root is two directories above this skill's
-base directory. The script needs `uv`, which fetches Python 3.13 on first run.
+base directory. The script runs on the system `python3` (3.9 or newer) and downloads
+nothing. Only without one does it fall back to `uv`, which fetches Python on first run.
 
 Every data command takes `--place` (a saved name, or a locality to geocode) or explicit
 `--lat/--lng`. Other flags: `--cuisine` filters by restaurant cuisine tag, `--max-km`,

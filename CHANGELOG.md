@@ -6,6 +6,12 @@ All notable changes to this project are recorded here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- `scripts/swiggy-food` runs on the system `python3` when it is 3.9 or newer, so the first
+  run downloads nothing. On claude.ai, where package installs can be blocked, `uv` failed to
+  fetch its build backend and the tool would not start. `uv` is now only the fallback.
+
 ## [0.2.0] - 2026-12-20
 
 ### Changed

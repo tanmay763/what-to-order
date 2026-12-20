@@ -1,2 +1,11 @@
 #!/bin/sh
-exec uv run --quiet --no-dev --project "$(dirname "$(realpath "$0")")/.." swiggy-food "$@"
+# The CLI is standard library only and runs on Python 3.9 or newer. Use the system
+# python3 when it is new enough, so the first run downloads nothing: claude.ai can
+# block package installs, and uv would fetch its build backend and Python 3.13.
+root="$(dirname "$(realpath "$0")")/.."
+if command -v python3 >/dev/null 2>&1 &&
+    python3 -c 'import sys; sys.exit(sys.version_info < (3, 9))' 2>/dev/null; then
+    PYTHONPATH="$root/src${PYTHONPATH:+:$PYTHONPATH}" PYTHONDONTWRITEBYTECODE=1 \
+        exec python3 -m swiggy_food "$@"
+fi
+exec uv run --quiet --no-dev --project "$root" swiggy-food "$@"
