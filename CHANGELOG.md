@@ -6,6 +6,8 @@ All notable changes to this project are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-20
+
 ### Fixed
 
 - `scripts/swiggy-food` runs on the system `python3` when it is 3.9 or newer, so the first
