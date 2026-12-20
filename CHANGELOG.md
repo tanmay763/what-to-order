@@ -6,6 +6,8 @@ All notable changes to this project are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-20
+
 ### Changed
 
 - The plugin now works in the Claude app and on claude.ai. The CLI wrapper moved from
