@@ -37,9 +37,10 @@ swiggy-food search "biryani" --place home --fresh    # ignore the cache, refetch
 swiggy-food cache                                    # size, age, location
 ```
 
-`swiggy-food` is on the Bash `PATH` while this plugin is enabled. It needs `uv`, which
-fetches Python 3.13 on first run. If the command is not found, run
-`uv run --project "${CLAUDE_PLUGIN_ROOT}" swiggy-food` in its place.
+`swiggy-food` above is short for the script `"${CLAUDE_PLUGIN_ROOT}/scripts/swiggy-food"`.
+Nothing puts it on the `PATH`, so run it by that full path every time. If
+`${CLAUDE_PLUGIN_ROOT}` is empty, the plugin root is two directories above this skill's
+base directory. The script needs `uv`, which fetches Python 3.13 on first run.
 
 Every data command takes `--place` (a saved name, or a locality to geocode) or explicit
 `--lat/--lng`. Other flags: `--cuisine` filters by restaurant cuisine tag, `--max-km`,

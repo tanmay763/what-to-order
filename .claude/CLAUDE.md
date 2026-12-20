@@ -15,7 +15,9 @@ README covers the layout, the CLI, and where data lives.
   `chore/`, `docs/`, `refactor/`, `test/`, `perf/`, `ci/`, `build/` or `revert/`. The `ci`
   check fails otherwise. If you work on a `claude/` branch, push the finished work to a
   branch with the right prefix, such as `fix/places-cache`, and open the PR from it.
-- Ruff is a dev dependency. `bin/swiggy-food` runs with `--no-dev`, so plugin users never
+- Keep `bin/` empty. claude.ai refuses a plugin with files in `bin/`, so the skill runs
+  `scripts/swiggy-food` by path.
+- Ruff is a dev dependency. `scripts/swiggy-food` runs with `--no-dev`, so plugin users never
   install it.
 
 This file is in `.claude/` and not at the repository root. The validator warns about a
@@ -27,7 +29,7 @@ The plugin uses semantic versioning. Installed users stay on the version in
 `.claude-plugin/plugin.json` until it changes, so a change they should receive needs a
 version bump.
 
-When a change touches what the plugin ships (`src/`, `skills/`, `bin/`,
+When a change touches what the plugin ships (`src/`, `skills/`, `scripts/`,
 `.claude-plugin/`, `pyproject.toml`), do these steps:
 
 1. Propose a bump to the user and give the reason. Use **patch** for a fix that does not

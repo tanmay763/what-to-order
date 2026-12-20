@@ -15,5 +15,13 @@
     "restaurants",
     "delivery",
     "india"
-  ]
+  ],
+  "network": {
+    "hosts": [
+      "www.swiggy.com",
+      "media-assets.swiggy.com",
+      "nominatim.openstreetmap.org",
+      "ip-api.com"
+    ]
+  }
 }
